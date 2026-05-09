@@ -1,0 +1,6 @@
+aiogram==3.4.1
+aiohttp==3.9.3
+yt-dlp==2023.12.30
+python-dotenv==1.0.1
+aiosqlite==0.20.0
+cachetools==5.3.3

@@ -1,0 +1,19 @@
+2026-05-09 19:48:27,539 - MediaDownloaderSaaS - INFO - Starting bot @video_nmbot
+2026-05-09 19:48:27,540 - MediaDownloaderSaaS - INFO - Keep-alive web server running on port 8080
+2026-05-09 19:48:27,697 - aiogram.dispatcher - INFO - Start polling
+2026-05-09 19:48:27,847 - aiogram.dispatcher - INFO - Run polling for bot @video_nmbot id=8308023383 - 'video_nm-bot'
+2026-05-09 19:48:45,308 - aiogram.event - INFO - Update id=936606101 is handled. Duration 515 ms by bot id=8308023383
+2026-05-09 19:48:50,287 - aiogram.event - INFO - Update id=936606102 is not handled. Duration 0 ms by bot id=8308023383
+2026-05-09 19:49:10,319 - aiogram.event - INFO - Update id=936606103 is not handled. Duration 0 ms by bot id=8308023383
+2026-05-09 19:49:14,306 - aiogram.event - INFO - Update id=936606104 is handled. Duration 452 ms by bot id=8308023383
+2026-05-09 19:49:16,144 - aiogram.event - INFO - Update id=936606105 is handled. Duration 202 ms by bot id=8308023383
+2026-05-09 19:49:21,030 - aiogram.event - INFO - Update id=936606106 is handled. Duration 172 ms by bot id=8308023383
+2026-05-09 19:49:41,352 - aiogram.event - INFO - Update id=936606107 is handled. Duration 1030 ms by bot id=8308023383
+2026-05-09 19:49:43,148 - aiogram.event - INFO - Update id=936606108 is handled. Duration 172 ms by bot id=8308023383
+2026-05-09 19:50:43,299 - aiogram.event - INFO - Update id=936606109 is handled. Duration 625 ms by bot id=8308023383
+2026-05-09 19:50:52,071 - MediaDownloaderSaaS - ERROR - Download error: Fayl topilmadi.
+2026-05-09 19:50:52,268 - aiogram.event - INFO - Update id=936606110 is handled. Duration 6438 ms by bot id=8308023383
+2026-05-09 19:54:22,782 - aiogram.event - INFO - Update id=936606111 is handled. Duration 640 ms by bot id=8308023383
+2026-05-09 19:54:28,331 - MediaDownloaderSaaS - ERROR - Download error: Fayl topilmadi.
+2026-05-09 19:54:28,489 - aiogram.event - INFO - Update id=936606112 is handled. Duration 4390 ms by bot id=8308023383
+2026-05-09 19:59:10,449 - aiogram.event - INFO - Update id=936606113 is handled. Duration 19156 ms by bot id=8308023383
